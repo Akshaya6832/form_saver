@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Form Vault Test",
+  "version": "1.0",
+  "description": "Capture submitted forms",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
