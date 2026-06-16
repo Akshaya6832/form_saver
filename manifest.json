@@ -3,11 +3,13 @@
   "name": "Form Vault Test",
   "version": "1.0",
   "description": "Capture submitted forms",
-  "permissions": [],
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
-      "js": ["content.js"]
+      "js": ["content.js"],
+      "all_frames": true
     }
   ]
 }
